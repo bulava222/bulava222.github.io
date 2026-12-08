@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+
+@import url("./firstscreen.css");
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.wrap {
+    margin: auto;
+    max-width: 1340px;
+    padding: 0 48px;
+}
+
+body {
+    background: #1D1D1D;
+}
+
+.text-12-16 {
+    font-family: "Vazirmatn", sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    text-transform: capitalize;
+
+}
+.text-12{
+font-family: "Vazirmatn";
+font-weight: 400;
+font-size: 12px;
+
+}
+
+.text-12-14 {
+    font-family: "Vazirmatn", sans-serif;
+    font-weight: 500;
+    font-size: 12px
+}
+.text-20{
+    font-family: "Vazirmatn";
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+}
+.text-light {
+    color: white;
+}
+
+.text-orange {
+    color: #CD4E17;
+}
+.text-center{
+text-align: center;
+}
+
+.m-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+.mt-4{
+    margin-top: 4px;
+}
+.fit-content{
+    width: fit-content;
+}
+.relative{
+    position: relative;
+}
+@media(min-width:1440px) {
+
+    .text-12-16 {
+        font-size: 16px;
+    }
+
+    .text-12-14 {
+
+        font-size: 14px
+    }
+}
